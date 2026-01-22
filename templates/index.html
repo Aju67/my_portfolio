@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajmal | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="nav-brand">Ajmal</div>
+    <button class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero reveal" id="hero">
+    <div class="hero-content">
+
+        <!-- DIAMOND PROFILE -->
+        <div class="profile-container">
+            <div class="diamond-outer">
+                <div class="diamond-inner">
+                    <img src="{{ url_for('static', filename='images/profile.jpg') }}"
+                         alt="Ajmal"
+                         class="diamond-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-text">
+            <h1 class="title">Hi, I'm <span>Ajmal</span></h1>
+            <p class="typing" id="typing"></p>
+
+            <div class="buttons">
+                <a href="{{ url_for('static', filename='resume/Ajmal_Resume.pdf') }}"
+                   class="btn"
+                   download>Download Resume</a>
+
+                <a href="/resume"
+                   class="btn outline"
+                   target="_blank">View Resume</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT ME -->
+<section class="section reveal" id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <div class="about-text">
+            <p class="about-intro">Hello! I'm <strong>Ajmal</strong>, a passionate B.Tech IT student with a keen interest in technology, innovation, and problem-solving.</p>
+            <p>I love building projects that make a real-world impact. From IoT-based emergency systems to web applications, I enjoy exploring different domains of technology. My goal is to become a skilled developer and contribute to meaningful technological advancements.</p>
+            <div class="about-highlights">
+                <div class="highlight-item">
+                    <span class="highlight-icon">🎯</span>
+                    <span>Problem Solver</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-icon">💻</span>
+                    <span>Tech Enthusiast</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-icon">🚀</span>
+                    <span>Innovator</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-icon">🚀</span>
+                    <span>Multi-Tasker</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-icon">📚</span>
+                    <span>Lifelong Learner</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section reveal" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="90"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Data Analytics</span>
+                <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Database (MySQL)</span>
+                <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">HTML / CSS / JS</span>
+                <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">AI & ML</span>
+                <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Automation</span>
+                <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section reveal" id="tools">
+    <h2>Tools</h2>
+    <div class="skills-container">
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">VS Code</span>
+                <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="95"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">GitHub</span>
+                <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Power BI</span>
+                <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Canva</span>
+                <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="90"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">MS Word</span>
+                <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-info">
+                <span class="skill-name">Excel</span>
+                <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section reveal" id="education">
+    <h2>Education</h2>
+    <div class="education">
+        <div class="edu-item">
+            <p><strong>UG – B.Tech IT</strong></p>
+            <p>SNS College of Technology</p>
+            <p class="location">📍 Coimbatore, TN</p>
+            <p class="score">Score: 89%</p>
+        </div>
+        <div class="edu-item">
+            <p><strong>HSC – PCM</strong></p>
+            <p>Sri Vijay Vidhyalaya Matric Higher Secondary School</p>
+            <p class="location">📍 Tirupattur, TN</p>
+            <p class="score">Score: 90%</p>
+        </div>
+        <div class="edu-item">
+            <p><strong>SSLC</strong></p>
+            <p>Selva Matric Higher Secondary School</p>
+            <p class="location">📍 Bargur, TN</p>
+            <p class="score">Score: 97%</p>
+        </div>
+    </div>
+</section>
+
+<!-- HOBBIES -->
+<section class="section reveal" id="hobbies">
+    <h2>Hobbies</h2>
+    <div class="hobbies">
+        <div class="hobby-item">
+            <span class="hobby-icon music">🎵</span>
+            <span class="hobby-name">Listening Music</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon book">📚</span>
+            <span class="hobby-name">Reading Books</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon story">🎬</span>
+            <span class="hobby-name">Watching Stories</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon poster">🎨</span>
+            <span class="hobby-name">Creating Posters</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon article">✍️</span>
+            <span class="hobby-name">Posting Articles</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon learn">💡</span>
+            <span class="hobby-name">Learning New Things</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon news">📰</span>
+            <span class="hobby-name">Reading News</span>
+        </div>
+        <div class="hobby-item">
+            <span class="hobby-icon project">🚀</span>
+            <span class="hobby-name">Creating Projects</span>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section reveal" id="projects">
+    <h2>Projects</h2>
+
+    <div class="cards">
+        <div class="project-card">
+            <a href="#" class="project-link" target="_blank">
+                <div class="project-img">
+                    <img src="{{ url_for('static', filename='images/eab-logo.png') }}" alt="EAB Logo" class="project-logo">
+                    <div class="project-overlay">
+                        <span class="view-btn">View Project</span>
+                    </div>
+                </div>
+            </a>
+            <div class="project-content">
+                <h3>EAB - Emergency Assistance Bracelet</h3>
+                <p>A smart bracelet designed to help women and pregnant ladies during emergencies. Instantly informs nearby hospitals and police stations in critical situations.</p>
+                <div class="project-achievement">
+                    <span class="achievement-badge">📄 Paper Presentation in 5+ Colleges</span>
+                </div>
+                <div class="project-tags">
+                    <span>IoT</span>
+                    <span>Healthcare</span>
+                    <span>Safety</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <a href="https://github.com/Aju67/Bakkie-Admixture-" class="project-link" target="_blank">
+                <div class="project-img">
+                    <img src="{{ url_for('static', filename='images/bakkie-logo.png') }}" alt="Bakkie Logo" class="project-logo">
+                    <div class="project-overlay">
+                        <span class="view-btn">View Project</span>
+                    </div>
+                </div>
+            </a>
+            <div class="project-content">
+                <h3>BAKKIE ADMIXTURE</h3>
+                <p>An innovative vending machine that dispenses food ingredients for quick meal preparation. Perfect for busy lifestyles with automated convenience.</p>
+                <div class="project-achievement">
+                    <span class="achievement-badge">📄 Paper Presentation in 4+ Colleges</span>
+                    <span class="achievement-badge patent">🏆 Design Patent No. 202441095844 A</span>
+                </div>
+                <div class="project-tags">
+                    <span>Automation</span>
+                    <span>IoT</span>
+                    <span>Innovation</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <a href="https://github.com/Aju67/Expense_Tracker" class="project-link" target="_blank">
+                <div class="project-img">
+                    <img src="{{ url_for('static', filename='images/expense-logo.png') }}" alt="Expense Tracker Logo" class="project-logo">
+                    <div class="project-overlay">
+                        <span class="view-btn">View Project</span>
+                    </div>
+                </div>
+            </a>
+            <div class="project-content">
+                <h3>Personal Expense Tracker</h3>
+                <p>A custom-built web app to track income, expenses, and remaining balance. Features purpose tracking and downloadable statements. Used daily on mobile.</p>
+                <div class="project-achievement">
+                    <span class="achievement-badge">🌐 Live Web Application</span>
+                </div>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Web App</span>
+                    <span>Finance</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section reveal" id="certifications">
+    <h2>Certifications</h2>
+
+    <div class="certifications">
+        <div class="cert-card">
+            <a href="{{ url_for('static', filename='images/oracle.jpg.png') }}" target="_blank" class="cert-link">
+                <div class="cert-img">
+                    <img src="{{ url_for('static', filename='images/oracle.jpg.png') }}" alt="Oracle Certification">
+                    <div class="cert-overlay">
+                        <span class="cert-view">View Certificate</span>
+                    </div>
+                </div>
+            </a>
+            <div class="cert-content">
+                <div class="cert-logo">🏆</div>
+                <h3>Oracle</h3>
+                <p>Database Certification</p>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <a href="{{ url_for('static', filename='images/nptel.jpg.png') }}" target="_blank" class="cert-link">
+                <div class="cert-img">
+                    <img src="{{ url_for('static', filename='images/nptel.jpg.png') }}" alt="NPTEL Certification">
+                    <div class="cert-overlay">
+                        <span class="cert-view">View Certificate</span>
+                    </div>
+                </div>
+            </a>
+            <div class="cert-content">
+                <div class="cert-logo">📜</div>
+                <h3>NPTEL</h3>
+                <p>Online Course Certification</p>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <a href="{{ url_for('static', filename='images/databricks.jpg.png') }}" target="_blank" class="cert-link">
+                <div class="cert-img">
+                    <img src="{{ url_for('static', filename='images/databricks.jpg.png') }}" alt="Databricks Certification">
+                    <div class="cert-overlay">
+                        <span class="cert-view">View Certificate</span>
+                    </div>
+                </div>
+            </a>
+            <div class="cert-content">
+                <div class="cert-logo">✨</div>
+                <h3>Databricks</h3>
+                <p>Data Analytics Certification</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section reveal" id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <p class="contact-intro">Feel free to reach out! I'm always open to discussing new projects, creative ideas, or opportunities.</p>
+            
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <h3 class="form-title">Send Me a Message</h3>
+                <form action="https://formspree.io/f/mwvvdaqn" method="POST" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn submit-btn">
+                        <span>Send Message</span>
+                        <span class="btn-icon">📨</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-divider">
+                <span>OR</span>
+            </div>
+
+            <h3 class="contact-alt-title">Reach Me Directly</h3>
+            <div class="contact-items">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div class="contact-details">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:amaju2401@gmail.com">amaju2401@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <div class="contact-details">
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:+918870001761">+91 88700 01761</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div class="contact-details">
+                        <span class="contact-label">Location</span>
+                        <span>Coimbatore, Tamil Nadu</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💼</span>
+                    <div class="contact-details">
+                        <span class="contact-label">LinkedIn</span>
+                        <a href="https://linkedin.com/in/-ajmal-a--" target="_blank">linkedin.com/in/-ajmal-a--</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🐙</span>
+                    <div class="contact-details">
+                        <span class="contact-label">GitHub</span>
+                        <a href="https://github.com/Aju67" target="_blank">github.com/Aju67</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>&copy; 2026 Ajmal. All rights reserved.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
